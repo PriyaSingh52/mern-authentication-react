@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api/auth";
+const BASE_URL = "https://mern-authentication-react-1.onrender.com/api/auth";
 
 /* ======================
    REGISTER
